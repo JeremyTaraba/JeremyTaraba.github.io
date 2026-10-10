@@ -504,21 +504,113 @@ body {
 }
 
 @media (max-width: 768px) {
-    /* Nav */
-    .nav-links { display: none; }
-    .navbar { width: 95%; padding: 0.8rem 1rem; }
+    /* --- Base Layout & Margins --- */
+    .section-container {
+        padding: 2rem 1rem;
+    }
     
-    /* About */
-    .about-panel { padding: 3rem 2rem; margin: 2rem 1rem; }
-    .about-panel h2 { font-size: 2.2rem; }
+    /* --- Navigation --- */
+    .nav-links { display: none; } /* Hides desktop links */
+    .navbar { 
+        width: 95%; 
+        padding: 0.6rem 1rem; 
+    }
+    .logo { 
+        font-size: 1.2rem; 
+    }
+    .btn-nav {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    /* --- Hero Section --- */
+    .hero-column {
+        padding-top: 2rem;
+        gap: 2rem;
+        min-height: auto; /* Allow natural height on mobile */
+    }
+    .hero-text-centered h1 { 
+        font-size: 2.3rem; /* Shrink massive desktop font */
+    }
+    .hero-text-centered .subtitle { 
+        font-size: 1rem; 
+        padding: 0 0.5rem; 
+    }
+    .cta-buttons-centered {
+        flex-direction: column; /* Stacks the app store badges */
+        align-items: center;
+        gap: 1rem;
+    }
+
+    /* --- Phone Mockups --- */
+    .phone-mockup-large {
+        width: 90vw; /* Scales down if the screen is super small */
+        max-width: 320px;
+        border-width: 8px; /* Slightly thinner phone borders for mobile */
+    }
+    .phone-mockup, .phone-mockup.mini {
+        width: 90vw;
+        max-width: 300px;
+    }
+
+    /* --- Section Headers --- */
+    .splash-header h2, 
+    .about-panel h2, 
+    .story-header h2 { 
+        font-size: 2rem; 
+    }
+    .gallery-title {
+        font-size: 1.5rem;
+        padding: 0.8rem 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    /* --- About Panel --- */
+    .about-panel { 
+        padding: 2.5rem 1.5rem; 
+        margin: 2rem 0.5rem; 
+        border-radius: 28px;
+    }
+    .about-description {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    .feature-checklist li {
+        font-size: 0.95rem;
+        align-items: flex-start;
+    }
     
-    /* Story / Quote */
-    .quote-card { padding: 4rem 2rem 3rem; margin: 0 1rem; }
-    .quote-mark { top: 2rem; left: 2rem; }
-    .quote-text { font-size: 1.2rem; }
+    /* --- Story / Quote Card --- */
+    .quote-card { 
+        padding: 3.5rem 1.5rem 2rem; 
+        margin: 0 0.5rem; 
+        border-radius: 28px;
+    }
+    .quote-mark { 
+        top: 1.5rem; 
+        left: 1.5rem; 
+        transform: scale(0.7); /* Shrinks the giant quotation mark */
+    }
+    .quote-text { 
+        font-size: 1.15rem; 
+        margin-bottom: 2rem;
+    }
     
-    /* Footer */
-    .site-footer { padding: 3rem 1.5rem 2rem; }
-    .footer-top, .footer-bottom { flex-direction: column; gap: 1.5rem; text-align: center; }
-    .footer-links { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    /* --- Footer --- */
+    .site-footer { 
+        padding: 3rem 1.5rem 2rem; 
+    }
+    .footer-top, .footer-bottom { 
+        flex-direction: column; 
+        gap: 1.5rem; 
+        text-align: center; 
+    }
+    .social-links {
+        justify-content: center;
+    }
+    .footer-links { 
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 1rem; 
+    }
 }
